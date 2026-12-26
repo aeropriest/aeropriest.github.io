@@ -246,6 +246,30 @@ export const projects: Project[] = [
 
   // ───────────────────────────── PRODUCTS & STARTUPS ─────────────────────────────
   {
+    slug: "flowsports",
+    portrait: true,
+    facets: ["mobile", "ai"],
+    title: "FlowTennis",
+    tagline: "An AI tennis coach that cuts the dead time out of your session",
+    category: "products",
+    period: "2026",
+    role: "Founder & builder",
+    org: "FlowSports",
+    status: "Live on the App Store and Google Play",
+    tags: ["iOS + Android", "SwiftUI", "On-device audio ML", "Kotlin", "Firebase", "Patent pending"],
+    description:
+      "Put your phone on a tripod behind the baseline and play. FlowTennis hears every ball strike, cuts the dead time and plays your shots back in slow motion. Each shot is named and scored, compared with a reference stroke and open to questions for the AI coach. A sister app, FlowPickle, brings the same idea to pickleball in Flutter.",
+    cover: "/images/flowtennis-ss-session.webp",
+    gallery: ["/images/flowtennis-ss-home.webp", "/images/flowtennis-ss-session.webp"],
+    logo: "/images/logos/flowtennis-icon.png",
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/id6812645032" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=ai.flowsports.flowtennis" },
+      { label: "flowsports.app", href: "https://www.flowsports.app" },
+    ],
+    featured: true,
+  },
+  {
     slug: "kyozo",
     portrait: true,
     facets: ["mobile", "saas"],
@@ -443,26 +467,6 @@ export const projects: Project[] = [
       { label: "Engadget", href: "https://www.engadget.com/2014-07-04-ezeecube-retro-gaming-stackable-media-hub.html" },
       { label: "YouTube", href: "https://www.youtube.com/@Ezeecube" },
     ],
-    featured: true,
-  },
-  {
-    slug: "flowsports",
-    portrait: true,
-    facets: ["mobile", "ai"],
-    title: "FlowTennis & FlowPickle",
-    tagline: "An AI coach for racket sports that cuts the dead time out of your session",
-    category: "products",
-    period: "2026",
-    role: "Founder & builder",
-    org: "FlowSports",
-    status: "TestFlight",
-    tags: ["iOS + Android", "SwiftUI", "On-device audio ML", "Flutter", "Kotlin", "Firebase"],
-    description:
-      "Mount a phone courtside, play, and get back only your shots in slow motion. Strikes are detected from audio on the device, dead time is cut, and pose-based drills score your form. FlowTennis is native iOS; a pure-JVM Kotlin engine ports the detection to Android; FlowPickle brings the same to pickleball in Flutter.",
-    cover: "/images/flowtennis-ss-session.webp",
-    gallery: ["/images/flowtennis-ss-home.webp", "/images/flowtennis-ss-session.webp"],
-    logo: "/images/logos/flowtennis-icon.png",
-    links: [{ label: "flowsports.app", href: "https://www.flowsports.app" }],
     featured: true,
   },
 
