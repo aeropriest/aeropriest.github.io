@@ -9,7 +9,7 @@ export function Footer() {
         <div>
           <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Let&apos;s build something.</h2>
           <p className="mt-2 max-w-xl text-sm text-muted">
-            Available for product leadership, Web3 and AI builds, and the odd piece of hardware. Based in
+            Available for fractional CTO work, AI and mobile builds, and product leadership. Based in
             Hong Kong, working with teams anywhere.
           </p>
         </div>

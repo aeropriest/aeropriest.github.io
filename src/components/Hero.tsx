@@ -32,6 +32,12 @@ export function Hero() {
 
           <div className="flex flex-wrap gap-2">
             <a
+              href="#services"
+              className="inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 text-sm font-medium text-white hover:opacity-90"
+            >
+              Work with me
+            </a>
+            <a
               href="#crypto"
               className="inline-flex items-center gap-2 rounded-full bg-fg px-4 py-2 text-sm font-medium text-bg hover:opacity-90"
             >

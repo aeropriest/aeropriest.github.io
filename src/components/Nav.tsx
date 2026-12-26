@@ -28,7 +28,12 @@ export function Nav() {
           {profile.name}
         </a>
 
-        <ul className="hidden items-center gap-5 text-sm text-muted lg:flex">
+        <ul className="hidden items-center gap-4 whitespace-nowrap text-sm text-muted xl:flex">
+          <li>
+            <a href="#services" className="hover:text-fg">
+              Work with me
+            </a>
+          </li>
           {categories.map((c) => (
             <li key={c.id}>
               <a href={`#${c.id}`} className="hover:text-fg">
