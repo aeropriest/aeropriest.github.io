@@ -17,6 +17,11 @@ const offers = [
     length: "About a day a week",
     text: "Roadmap, architecture, vendor and hiring decisions, with hands-on delivery when it is needed.",
   },
+  {
+    title: "Patenting your tech",
+    length: "Per invention",
+    text: "Find what is worth protecting, search prior art and prepare the filing with your patent attorney. I am the sole inventor on a granted Hong Kong short-term patent, with US and PCT applications.",
+  },
 ];
 
 export function Services() {
@@ -26,7 +31,7 @@ export function Services() {
       <p className="mt-2 max-w-xl text-sm text-muted">
         For founders without a strong tech lead. Start with a small piece of work and carry on if it helps.
       </p>
-      <ul className="mt-6 grid gap-4 md:grid-cols-3">
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {offers.map((o) => (
           <li key={o.title} className="card rounded-xl p-5">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted">{o.length}</p>

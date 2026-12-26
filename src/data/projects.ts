@@ -61,6 +61,7 @@ export const profile = {
 };
 
 export const skills = [
+  "Patents & IP strategy",
   "React / Next.js",
   "React Native / Expo",
   "Flutter",
@@ -387,10 +388,13 @@ export const projects: Project[] = [
     period: "2025",
     role: "Product & builder",
     org: "Axar Soft",
-    status: "Prototype",
-    tags: ["ESP32-S3", "Voice AI", "OpenAI Realtime", "WebRTC", "Next.js"],
+    status: "Production ready · Licensed · Patented",
+    tags: ["Patent HK30101316", "ESP32-S3", "Voice AI", "OpenAI Realtime", "WebRTC", "Next.js"],
     description:
       "An interactive soft toy for kids: press its hand, ask anything and it replies in conversation. It runs ESP32-S3 voice firmware over Wi-Fi, with a companion app for picking characters such as space explorer, science master and maths guru.",
+    highlights: [
+      "Patented: HK short-term patent HK30101316 (2024), interactive education device and method for guidance using AI; US and PCT applications filed",
+    ],
     cover: "/images/maxi-lawn.webp",
     gallery: ["/images/maxi-lawn.webp", "/images/maxi-garden.webp", "/images/maxi-closeup.webp", "/images/maxi-sofa.webp", "/images/maxi-app.webp", "/images/maxi-space.webp", "/images/maxi-science.webp", "/images/maxi-maths.webp", "/images/maxi-history.webp", "/images/maxi-nanny.webp"],
     featured: true,
