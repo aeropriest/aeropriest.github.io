@@ -259,8 +259,8 @@ export const projects: Project[] = [
     tags: ["iOS + Android", "SwiftUI", "On-device audio ML", "Kotlin", "Firebase", "Patent pending"],
     description:
       "Put your phone on a tripod behind the baseline and play. FlowTennis hears every ball strike, cuts the dead time and plays your shots back in slow motion. Each shot is named and scored, compared with a reference stroke and open to questions for the AI coach. A sister app, FlowPickle, brings the same idea to pickleball in Flutter.",
-    cover: "/images/flowtennis-ss-session.webp",
-    gallery: ["/images/flowtennis-ss-home.webp", "/images/flowtennis-ss-session.webp"],
+    cover: "/images/flowtennis-home-forehand.webp",
+    gallery: ["/images/flowtennis-home-forehand.webp", "/images/flowtennis-home-serve.webp", "/images/flowtennis-compare-forehand.webp", "/images/flowtennis-compare-serve.webp", "/images/flowtennis-coach.webp", "/images/flowtennis-matches.webp", "/images/flowtennis-shots.webp", "/images/flowtennis-start-session.webp"],
     logo: "/images/logos/flowtennis-icon.png",
     links: [
       { label: "App Store", href: "https://apps.apple.com/app/id6812645032" },
@@ -376,6 +376,23 @@ export const projects: Project[] = [
       { label: "GitHub · RollBot", href: "https://github.com/aeropriest/RollBot" },
       { label: "Build series", href: "https://www.youtube.com/watch?v=45vGDQbSJQA" },
     ],
+    featured: true,
+  },
+  {
+    slug: "maxi",
+    facets: ["iot", "ai", "mobile"],
+    title: "MAXI, the AI talking soft toy",
+    tagline: "A cuddly toy that answers a child's questions out loud, with no screen",
+    category: "products",
+    period: "2025",
+    role: "Product & builder",
+    org: "Axar Soft",
+    status: "Prototype",
+    tags: ["ESP32-S3", "Voice AI", "OpenAI Realtime", "WebRTC", "Next.js"],
+    description:
+      "An interactive soft toy for kids: press its hand, ask anything and it replies in conversation. It runs ESP32-S3 voice firmware over Wi-Fi, with a companion app for picking characters such as space explorer, science master and maths guru.",
+    cover: "/images/maxi-lawn.webp",
+    gallery: ["/images/maxi-lawn.webp", "/images/maxi-garden.webp", "/images/maxi-closeup.webp", "/images/maxi-sofa.webp", "/images/maxi-app.webp", "/images/maxi-space.webp", "/images/maxi-science.webp", "/images/maxi-maths.webp", "/images/maxi-history.webp", "/images/maxi-nanny.webp"],
     featured: true,
   },
   {
